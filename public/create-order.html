@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Новая заявка - АвтоЗаказ</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header class="app-bar">
+            <h1>Новая заявка</h1>
+            <button class="icon-btn" onclick="location.href='orders.html'">Назад</button>
+        </header>
+        <main class="container">
+            <div class="card">
+                <form id="orderForm" novalidate>
+                    <div class="field">
+                        <label>Автомобиль</label>
+                        <select name="carId" required>
+                            <option value="">- выберите -</option>
+                        </select>
+                        <div class="error"></div>
+                    </div>
+                    <div class="field">
+                        <label>Дата и время начала аренды</label>
+                        <input  name="startDate" type="datetime-local" required>
+                        <div class="error"></div>
+                    </div>
+                    <div class="field">
+                        <label>Способ получения</label>
+                        <select name="deliveryMethod" required>
+                            <option value="">- выберите -</option>
+                            <option>самовызов</option>
+                            <option>доставка по адресу</option>
+                        </select>
+                        <div class="error"></div>
+                    </div>
+                    <div class="field">
+                        <label>Способ оплаты</label>
+                        <select name="paymentMethod" required>
+                            <option value="">- выберите -</option>
+                            <option>при получении</option>
+                            <option>переводом по СБП</option>
+                        </select>
+                        <div class="error"></div>
+                    </div>
+                    <button class="btn" type="submit">Отправить</button>
+                </form>
+            </div>
+        </main>
+        <script src="js/validation.js"></script>
+        <script src="js/api.js"></script>
+        <script src="js/create-order.js"></script>
+    </body>
+</html>

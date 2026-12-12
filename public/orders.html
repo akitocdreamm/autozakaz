@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Мои заявки - АвтоЗаказ</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header class="app-bar">
+            <h1>Мои заказы</h1>
+            <div>
+                <button class="icon-btn" onclick="location.href='create-order.html'">+</button>
+                <button class="icon-btn" id="logoutBtn">Выход</button>
+            </div>
+        </header>
+        <main class="container" id="ordersList"></main>
+
+        <dialog id="reviewDialog" style="border: 0; border-radius: 14px; padding: 20px; max-width: 340px; width: 90%;">
+            <h3>Отзыв о заявке</h3>
+            <div class="stars" id="stars">
+                <span data-v="1">⭐</span>
+                <span data-v="2">⭐</span>
+                <span data-v="3">⭐</span>
+                <span data-v="4">⭐</span>
+                <span data-v="5">⭐</span>
+            </div>
+            <textarea id="reviewText" rows="3" style="width: 100%; padding: 10px; border-radius: 10px; border: 2px solid #e5e7eb; font-family: inherit;" placeholder="Ваш отзыв..."></textarea>
+            <div style="display: flex;gap: 8px; margin-top: 12px;">
+                <button class="btn" id="sendReview">Отправить</button>
+                <button class="btn" style="background: #6b7280;" id="closeDialog">Отмена</button>
+            </div>
+        </dialog>
+
+        <script src="js/validation.js"></script>
+        <script src="js/api.js"></script>
+        <script src="js/orders.js"></script>
+    </body>
+</html>
